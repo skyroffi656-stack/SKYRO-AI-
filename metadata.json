@@ -1,0 +1,8 @@
+{
+  "name": "Remix SKYRO",
+  "description": "Multilingual AI assistant with chat, voice, image analysis \u0026 editing, PDF Q\u0026A, video tools, cloud sync, and data export/backup controls.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
